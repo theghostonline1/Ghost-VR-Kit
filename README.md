@@ -24,7 +24,7 @@ log. `mac/psvr2_null.h` sets where the made-up head and hands are, so a mod's dr
 | `src/vr_exports.h` | Where each firmware's headset libraries keep their functions: 5.50, 6.50, 7.20, 7.61, 8.40, 9.00, 10.00, 10.01, 10.20, 10.40, 10.60, 11.60, 12.20, 12.40, 13.20, 13.40, 13.60 |
 | `src/warp.h` | The lens tables that put more detail in the middle of the picture |
 | `src/gv_modlog.h` | The log of a mod, as [LOG.md](LOG.md) describes it |
-| `firmware/firmware.h` | For payloads that change a running PS4 or PS5 game: the places in the system libraries, 5.50, 7.20, 7.40, 7.61, 8.40, 8.60, 9.00, 9.05, 9.20, 9.40, 9.60, 10.01, 10.20, 10.40, 10.60, 11.00, 11.40, 11.60, 12.00, 12.02, 12.20, 12.40, 12.60, 12.70, 13.00, 13.20, 13.40, 13.42, 13.60 |
+| `firmware/firmware.h` | For payloads that change a running PS4 or PS5 game: the places in the system libraries, 5.50, 6.50, 7.20, 7.40, 7.61, 8.40, 8.60, 9.00, 9.05, 9.20, 9.40, 9.60, 10.01, 10.20, 10.40, 10.60, 11.00, 11.40, 11.60, 12.00, 12.02, 12.20, 12.40, 12.60, 12.70, 13.00, 13.20, 13.40, 13.42, 13.60 |
 | `sample/hello_vr.c` | A whole program in one file: start, draw, hand over, stop |
 | `mac/` | The made-up headset |
 
@@ -62,4 +62,4 @@ Put a `ghostvr.json` in your repository and it's in the app for everyone, with y
 GPL-3.0-or-later. Use it in a mod that is under the GPL too, keep the notices in the files, and say where it's from. Thanks to
 everyone who sent a firmware's files: their names are with each firmware in #firmwares.
 
-This folder is made by `tools/make_kit.py` in Ghost VR, version 1.1.0. Send changes there.
+This folder is made by `tools/make_kit.py` in Ghost VR, version 1.3.0. Send changes there.
