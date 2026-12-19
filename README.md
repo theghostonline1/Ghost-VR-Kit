@@ -62,4 +62,4 @@ Put a `ghostvr.json` in your repository and it's in the app for everyone, with y
 GPL-3.0-or-later. Use it in a mod that is under the GPL too, keep the notices in the files, and say where it's from. Thanks to
 everyone who sent a firmware's files: their names are with each firmware in #firmwares.
 
-This folder is made by `tools/make_kit.py` in Ghost VR, version 1.3.0. Send changes there.
+This folder is made by `tools/make_kit.py` in Ghost VR, version 1.4.0. Send changes there.
