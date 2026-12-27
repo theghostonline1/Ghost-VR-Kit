@@ -1,6 +1,6 @@
 # Ghost VR kit
 
-The PS VR2 code of [Ghost VR](https://theghostonline.dev/theghostonline/Ghost-VR) on its own, for people who make VR mods for
+The PS VR2 code of [Ghost VR](https://github.com/theghostonline1/Ghost-VR) on its own, for people who make VR mods for
 the PS5. Head tracking, the Sense controllers, hand tracking, eye tracking and the output to the headset, on every firmware
 Ghost VR knows. When a firmware is added to Ghost VR, it comes here too: update `src` and `firmware` and your mod has it.
 
@@ -54,7 +54,7 @@ place. Ghost VR's `pc/` folder has that part.
 ## Add your mod to Ghost VR
 
 Put a `ghostvr.json` in your repository and it's in the app for everyone, with your name, your links and your own releases. The
-[guide](https://theghostonline.dev/manual/ghost-vr/make-mods.html) has an example for each kind of mod. Questions go in
+[guide](https://theghostonline1.github.io/Ghost-VR/make-mods.html) has an example for each kind of mod. Questions go in
 #workshop on [Discord](https://discord.gg/PU9Er858Qp).
 
 ## Licence
